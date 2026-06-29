@@ -1,0 +1,6 @@
+# config/environment.yaml
+# 全局环境配置
+
+base_url: "https://practicetestautomation.com/practice-test-login/"
+timeout: 10
+browser: "chrome"
